@@ -1,0 +1,10 @@
+com\phonepe\phonepaywallet\entity\Wallet.class
+com\phonepe\phonepaywallet\dto\UserRegistrationRequest.class
+com\phonepe\phonepaywallet\dto\WalletResponse.class
+com\phonepe\phonepaywallet\entity\Transaction$TransactionStatus.class
+com\phonepe\phonepaywallet\repository\WalletRepository.class
+com\phonepe\phonepaywallet\entity\User.class
+com\phonepe\phonepaywallet\repository\UserRepository.class
+com\phonepe\phonepaywallet\dto\ApiResponse.class
+com\phonepe\phonepaywallet\dto\LoginRequest.class
+com\phonepe\phonepaywallet\entity\Transaction.class
